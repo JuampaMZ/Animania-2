@@ -1,0 +1,182 @@
+
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600;700&family=Poppins:wght@400;600;800&display=swap");
+
+
+
+:root{
+  --brand-green:#69ca00;
+  --brand-yellow:#fefe00; /* alt: #ffff00 */
+  --brand-orange:#e6710d; /* alt: #fe7b00 (si lo usás) */
+  --primary: var(--brand-green);
+  --secondary: var(--brand-yellow);
+  --accent: var(--brand-orange);
+  --bg:#fffef5;
+  --surface:#ffffff;
+  --text:#1b1b1b;
+  --muted:#667085;
+  --radius:18px;
+  --shadow:0 10px 18px rgba(0,0,0,.07);
+  --shadow-hover:0 16px 28px rgba(0,0,0,.12);
+}
+body{font-family:'Poppins', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif}
+h1,h2,h3,.section-title,.brand-title{font-family:'Fredoka', 'Poppins', system-ui, sans-serif}
+
+
+
+/* Header sticky robusto */
+.site-header{
+  position: sticky !important;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: saturate(1.2) blur(6px);
+  background: linear-gradient(90deg, rgba(255,255,255,.96), rgba(255,255,255,.92));
+  border-bottom: 1px solid rgba(0,0,0,.06);
+}
+.site-header .nav .nav-link{
+  border-radius:999px;
+  font-weight:800;
+}
+.site-header .nav .nav-link:hover{ background:rgba(254,254,0,.18) }
+.site-bg{ position:fixed; inset:0; z-index:0; pointer-events:none }
+
+
+
+/* Cards más juguetonas */
+.theme-card{
+  border:0 !important;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  overflow:hidden;
+  position:relative;
+  transform-origin: center;
+  transition: transform .18s ease, box-shadow .2s ease;
+}
+.theme-card:hover{ transform: translateY(-4px) rotate(-.2deg); box-shadow: var(--shadow-hover) }
+.theme-card::before{
+  content:'';
+  position:absolute;
+  inset:0;
+  background:
+    radial-gradient(30px 30px at 12% 12%, rgba(254,254,0,.22), transparent 60%),
+    radial-gradient(28px 28px at 80% 18%, rgba(230,113,13,.20), transparent 60%),
+    radial-gradient(18px 18px at 24% 80%, rgba(105,202,0,.18), transparent 60%);
+  opacity:.6;
+  pointer-events:none;
+}
+.theme-card .btn-theme{
+  border:0 !important;
+  background: linear-gradient(135deg, var(--primary), var(--accent)) !important;
+  color:#111 !important;
+  font-weight:900;
+  text-shadow: 0 1px 0 rgba(255,255,255,.35);
+  box-shadow: 0 8px 16px rgba(105,202,0,.25);
+}
+.theme-card .btn-theme:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 12px 22px rgba(105,202,0,.32);
+}
+/* Sticker en esquina */
+.theme-card::after{
+  content:'🎉';
+  position:absolute;
+  right:10px; top:10px;
+  font-size:20px;
+  transform: rotate(12deg);
+  filter: drop-shadow(0 2px 0 rgba(0,0,0,.08));
+}
+
+
+
+/* Footer sólido y redes con máscara SVG */
+.site-footer{ margin-top:72px }
+.site-footer.footer-solid{
+  background: linear-gradient(180deg, #222, #111);
+  color:#fff;
+  border-top:none;
+}
+.site-footer .social-bar{ display:flex; gap:12px; align-items:center }
+.social-link{
+  width:28px; height:28px; display:inline-block;
+  background:#fff;
+  -webkit-mask-repeat:no-repeat; mask-repeat:no-repeat;
+  -webkit-mask-position:center; mask-position:center;
+  -webkit-mask-size:contain; mask-size:contain;
+  transition: transform .15s ease, background .2s ease, box-shadow .2s ease;
+}
+.social-link:hover{ transform: translateY(-2px) }
+.social-fb{ -webkit-mask-image:url('/social/facebook.svg'); mask-image:url('/social/facebook.svg') }
+.social-ig{ -webkit-mask-image:url('/social/instagram.svg'); mask-image:url('/social/instagram.svg') }
+.social-fb:hover{ background:#1877F2 }
+.social-ig:hover{
+  background: radial-gradient(circle at 30% 30%, #FEDA77, #F58529 40%, #DD2A7B 70%, #8134AF 90%);
+}
+
+
+
+/* Contacto más divertido */
+.section--contacto .how-card{
+  border:0;
+  border-radius: 22px;
+  background:
+    linear-gradient(180deg, rgba(255,255,255,.95), rgba(255,255,255,.92)),
+    radial-gradient(48px 48px at 12% 12%, rgba(254,254,0,.25), transparent 60%),
+    radial-gradient(42px 42px at 86% 16%, rgba(105,202,0,.22), transparent 60%),
+    radial-gradient(36px 36px at 24% 88%, rgba(230,113,13,.18), transparent 60%);
+  box-shadow: var(--shadow);
+  padding: 18px;
+}
+.section--contacto .form-field{
+  border:1.5px solid var(--brand-green);
+  border-radius: 14px;
+  padding: 12px 14px;
+  outline:0;
+  transition: box-shadow .15s ease, border-color .15s ease;
+  background:#fff;
+}
+.section--contacto .form-field:focus{
+  border-color: var(--brand-orange);
+  box-shadow: 0 0 0 4px rgba(230,113,13,.18);
+}
+.section--contacto .btn-submit{
+  appearance:none; border:0; border-radius:14px; padding:12px 16px;
+  font-weight:900;
+  background: linear-gradient(135deg, var(--brand-yellow), var(--brand-orange));
+  color:#111;
+  box-shadow: 0 10px 18px rgba(254,254,0,.25);
+}
+.section--contacto .btn-submit:hover{ transform: translateY(-2px) }
+
+
+.sr-only{position:absolute;left:-999px;top:auto;width:1px;height:1px;overflow:hidden}
+
+
+/* === Theme card variants === */
+.card-polaroid{
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,.10), 0 0 0 1px var(--border) inset;
+  transform: rotate(-0.5deg);
+  border: 12px solid #fff;
+}
+.card-polaroid .theme-title{ font-family: var(--font-display); }
+.card-polaroid:hover{ transform: translateY(-6px) rotate(0deg); }
+
+.card-bubble{
+  background: radial-gradient(circle at 20% 20%, rgba(254,254,0,.2), transparent 60%), #fff;
+  border-radius: 28px;
+  box-shadow: 0 8px 22px rgba(0,0,0,.10);
+  position: relative;
+}
+.card-bubble::after{
+  content:""; position:absolute; right:-12px; top:-12px; width:78px; height:78px;
+  background:
+    radial-gradient(circle at 35% 35%, var(--brand-lime), transparent 56%),
+    radial-gradient(circle at 68% 68%, var(--brand-orange), transparent 56%);
+  border-radius: 20px; opacity:.35; transform: rotate(15deg);
+}
+.card-bubble:hover::after{ transform: rotate(0deg) translateY(2px) }
+
+/* Fixed fallback */
+@media (pointer: fine){
+  .site-header{ position: sticky; top:0; }
+}

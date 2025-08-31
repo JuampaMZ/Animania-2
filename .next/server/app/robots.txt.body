@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://animania.vercel.app
+Sitemap: https://animania.vercel.app/sitemap.xml

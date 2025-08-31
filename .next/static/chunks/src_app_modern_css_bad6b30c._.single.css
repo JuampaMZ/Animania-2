@@ -1,0 +1,255 @@
+/* [project]/src/app/modern.css [app-client] (css) */
+:root {
+  --brand-green: #69ca00;
+  --brand-yellow: #fefe00;
+  --brand-orange: #e6710d;
+  --primary: var(--brand-green);
+  --secondary: var(--brand-yellow);
+  --accent: var(--brand-orange);
+  --bg: #fffef5;
+  --surface: #fff;
+  --text: #1b1b1b;
+  --muted: #667085;
+  --radius: 18px;
+  --shadow: 0 10px 18px rgba(0, 0, 0, .07);
+  --shadow-hover: 0 16px 28px rgba(0, 0, 0, .12);
+}
+
+body {
+  font-family: Poppins, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, Arial, sans-serif;
+}
+
+h1, h2, h3, .section-title, .brand-title {
+  font-family: Fredoka, Poppins, system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Roboto, Noto Sans, Ubuntu, Cantarell, Helvetica Neue, sans-serif;
+}
+
+.site-header {
+  z-index: 1000;
+  -webkit-backdrop-filter: saturate(1.2) blur(6px);
+  backdrop-filter: saturate(1.2) blur(6px);
+  background: linear-gradient(90deg, rgba(255, 255, 255, .96), rgba(255, 255, 255, .92));
+  border-bottom: 1px solid rgba(0, 0, 0, .06);
+  top: 0;
+  position: -webkit-sticky !important;
+  position: sticky !important;
+}
+
+.site-header .nav .nav-link {
+  border-radius: 999px;
+  font-weight: 800;
+}
+
+.site-header .nav .nav-link:hover {
+  background: rgba(254, 254, 0, .18);
+}
+
+.site-bg {
+  z-index: 0;
+  pointer-events: none;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.theme-card {
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transform-origin: center;
+  transition: transform .18s, box-shadow .2s;
+  position: relative;
+  overflow: hidden;
+  border: 0 !important;
+}
+
+.theme-card:hover {
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-4px)rotate(-.2deg);
+}
+
+.theme-card:before {
+  content: "";
+  opacity: .6;
+  pointer-events: none;
+  background: radial-gradient(30px 30px at 12% 12%, rgba(254, 254, 0, .22), rgba(0, 0, 0, 0) 60%), radial-gradient(28px 28px at 80% 18%, rgba(230, 113, 13, .2), rgba(0, 0, 0, 0) 60%), radial-gradient(18px 18px at 24% 80%, rgba(105, 202, 0, .18), rgba(0, 0, 0, 0) 60%);
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.theme-card .btn-theme {
+  text-shadow: 0 1px rgba(255, 255, 255, .35);
+  font-weight: 900;
+  box-shadow: 0 8px 16px rgba(105, 202, 0, .25);
+  background: linear-gradient(135deg, var(--primary), var(--accent)) !important;
+  color: #111 !important;
+  border: 0 !important;
+}
+
+.theme-card .btn-theme:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 22px rgba(105, 202, 0, .32);
+}
+
+.theme-card:after {
+  content: "🎉";
+  filter: drop-shadow(0 2px rgba(0, 0, 0, .08));
+  font-size: 20px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  transform: rotate(12deg);
+}
+
+.site-footer {
+  margin-top: 72px;
+}
+
+.site-footer.footer-solid {
+  color: #fff;
+  background: linear-gradient(#222, #111);
+  border-top: none;
+}
+
+.site-footer .social-bar {
+  align-items: center;
+  gap: 12px;
+  display: flex;
+}
+
+.social-link {
+  background: #fff;
+  width: 28px;
+  height: 28px;
+  transition: transform .15s, background .2s, box-shadow .2s;
+  display: inline-block;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+}
+
+.social-link:hover {
+  transform: translateY(-2px);
+}
+
+.social-fb {
+  -webkit-mask-image: url("/social/facebook.svg");
+  mask-image: url("/social/facebook.svg");
+}
+
+.social-ig {
+  -webkit-mask-image: url("/social/instagram.svg");
+  mask-image: url("/social/instagram.svg");
+}
+
+.social-fb:hover {
+  background: #1877f2;
+}
+
+.social-ig:hover {
+  background: radial-gradient(circle at 30% 30%, #feda77, #f58529 40%, #dd2a7b 70%, #8134af 90%);
+}
+
+.section--contacto .how-card {
+  box-shadow: var(--shadow);
+  background: linear-gradient(rgba(255, 255, 255, .95), rgba(255, 255, 255, .92)), radial-gradient(48px 48px at 12% 12%, rgba(254, 254, 0, .25), rgba(0, 0, 0, 0) 60%), radial-gradient(42px 42px at 86% 16%, rgba(105, 202, 0, .22), rgba(0, 0, 0, 0) 60%), radial-gradient(36px 36px at 24% 88%, rgba(230, 113, 13, .18), rgba(0, 0, 0, 0) 60%);
+  border: 0;
+  border-radius: 22px;
+  padding: 18px;
+}
+
+.section--contacto .form-field {
+  border: 1.5px solid var(--brand-green);
+  background: #fff;
+  border-radius: 14px;
+  outline: 0;
+  padding: 12px 14px;
+  transition: box-shadow .15s, border-color .15s;
+}
+
+.section--contacto .form-field:focus {
+  border-color: var(--brand-orange);
+  box-shadow: 0 0 0 4px rgba(230, 113, 13, .18);
+}
+
+.section--contacto .btn-submit {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background: linear-gradient(135deg, var(--brand-yellow), var(--brand-orange));
+  color: #111;
+  border: 0;
+  border-radius: 14px;
+  padding: 12px 16px;
+  font-weight: 900;
+  box-shadow: 0 10px 18px rgba(254, 254, 0, .25);
+}
+
+.section--contacto .btn-submit:hover {
+  transform: translateY(-2px);
+}
+
+.sr-only {
+  width: 1px;
+  height: 1px;
+  position: absolute;
+  top: auto;
+  left: -999px;
+  overflow: hidden;
+}
+
+.card-polaroid {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .1), 0 0 0 1px var(--border) inset;
+  background: #fff;
+  border: 12px solid #fff;
+  border-radius: 18px;
+  transform: rotate(-.5deg);
+}
+
+.card-polaroid .theme-title {
+  font-family: var(--font-display);
+}
+
+.card-polaroid:hover {
+  transform: translateY(-6px)rotate(0);
+}
+
+.card-bubble {
+  background: radial-gradient(circle at 20% 20%, rgba(254, 254, 0, .2), rgba(0, 0, 0, 0) 60%), #fff;
+  border-radius: 28px;
+  position: relative;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, .1);
+}
+
+.card-bubble:after {
+  content: "";
+  background: radial-gradient(circle at 35% 35%, var(--brand-lime), transparent 56%), radial-gradient(circle at 68% 68%, var(--brand-orange), transparent 56%);
+  opacity: .35;
+  border-radius: 20px;
+  width: 78px;
+  height: 78px;
+  position: absolute;
+  top: -12px;
+  right: -12px;
+  transform: rotate(15deg);
+}
+
+.card-bubble:hover:after {
+  transform: rotate(0)translateY(2px);
+}
+
+@media (pointer: fine) {
+  .site-header {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+  }
+}
+
+/*# sourceMappingURL=src_app_modern_css_bad6b30c._.single.css.map*/
