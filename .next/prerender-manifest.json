@@ -1,1 +1,11 @@
-{"version":4,"routes":{"/tematicas/fluo-mania":{},"/tematicas/magic-mania":{},"/tematicas/science-mania":{},"/tematicas/futbol-mania":{},"/tematicas/art-mania":{},"/tematicas/kermesse-mania":{},"/tematicas/summer-mania":{},"/tematicas/beauty-mania":{},"/tematicas/cooking-mania":{},"/tematicas/garden-mania":{},"/tematicas/zumba-mania":{},"/tematicas/minuto-mania":{},"/tematicas/aquakermesse-mania":{},"/tematicas/basic-mania":{}},"dynamicRoutes":{"/tematicas/[slug]":{"dataRoute":null,"dataRouteRegex":null,"fallback":null,"fallbackRevalidate":false,"fallbackSourceRoute":"/tematicas/[slug]","routeRegex":"^\\/tematicas\\/([^/]+?)(?:\\/)?$","allowHeader":[]}},"notFoundRoutes":[],"preview":{"previewModeId":"88b2c08c5f9472bc24888c900423bc1c","previewModeSigningKey":"6102fa37748f64dc896af9a9ccb4bce09fcef98478e7c6defec6dd3ed8fbd9bd","previewModeEncryptionKey":"f596105a0e75978eda2aef6f9880eea2be3f9c60338fbdb17ad07b346fde3458"}}
+{
+  "version": 4,
+  "routes": {},
+  "dynamicRoutes": {},
+  "notFoundRoutes": [],
+  "preview": {
+    "previewModeId": "63da3843617e5a8fe8b8f5f5f0415c96",
+    "previewModeSigningKey": "fc3f897ceb618d901c74e30cdfd60f152371489c7f15b7d291fd263f0b89ad73",
+    "previewModeEncryptionKey": "47a6058fbe48e088100237488b02a1be3292f905bf9d2129ff4314569c31e991"
+  }
+}

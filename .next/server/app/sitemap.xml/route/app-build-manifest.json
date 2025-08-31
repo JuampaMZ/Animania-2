@@ -1,11 +1,11 @@
 {
   "pages": {
     "/sitemap.xml/route": [
-      "static/chunks/c62b4372c26b460f.js",
-      "static/chunks/5564f493499345f1.js",
-      "static/chunks/202abb9aed9e828b.js",
-      "static/chunks/0656f51f27ce398d.js",
-      "static/chunks/turbopack-b1866ba64add87b3.js"
+      "static/chunks/3a25ae818b9306d3.js",
+      "static/chunks/8443ea55e2aa7f26.js",
+      "static/chunks/5808fac5cb84c468.js",
+      "static/chunks/eb913ef32c5a3b80.js",
+      "static/chunks/turbopack-89b1f4f39f8818b6.js"
     ]
   }
 }

@@ -1,22 +1,22 @@
 {
   "pages": {
     "/page": [
-      "static/chunks/node_modules_90d6e9af._.js",
-      "static/chunks/src_6a5866d2._.js",
-      "static/chunks/src_app_ea991b15._.css",
-      "static/chunks/src_app_layout_tsx_0a548d63._.js",
-      "static/chunks/node_modules_next_dist_client_components_builtin_global-error_b09bc191.js",
-      "static/chunks/_ad7bf264._.js",
-      "static/chunks/src_app_page_tsx_b09bc191._.js",
-      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_57d40746._.js",
-      "static/chunks/node_modules_next_dist_compiled_react-dom_1e674e59._.js",
-      "static/chunks/node_modules_next_dist_compiled_next-devtools_index_a9cb0712.js",
-      "static/chunks/node_modules_next_dist_compiled_5150ccfd._.js",
-      "static/chunks/node_modules_next_dist_client_cf1d9188._.js",
-      "static/chunks/node_modules_next_dist_b0daae9a._.js",
-      "static/chunks/node_modules_@swc_helpers_cjs_b3dc30d6._.js",
-      "static/chunks/_a0ff3932._.js",
-      "static/chunks/turbopack-_cdba956c._.js"
+      "static/chunks/f1bb5_091d11b6._.js",
+      "static/chunks/animania-web-2_src_56a7f874._.js",
+      "static/chunks/animania-web-2_src_app_ec605931._.css",
+      "static/chunks/animania-web-2_src_app_layout_tsx_0726b2cf._.js",
+      "static/chunks/f1bb5_next_dist_client_components_builtin_global-error_3a3341ca.js",
+      "static/chunks/animania-web-2_b7a308c5._.js",
+      "static/chunks/animania-web-2_src_app_page_tsx_3a3341ca._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_468f7503._.js",
+      "static/chunks/f1bb5_next_dist_compiled_react-dom_5b6b231d._.js",
+      "static/chunks/f1bb5_next_dist_compiled_next-devtools_index_36b91f61.js",
+      "static/chunks/f1bb5_next_dist_compiled_016db7c0._.js",
+      "static/chunks/f1bb5_next_dist_client_d72275e4._.js",
+      "static/chunks/f1bb5_next_dist_6f130c49._.js",
+      "static/chunks/f1bb5_@swc_helpers_cjs_69cf35df._.js",
+      "static/chunks/animania-web-2_a0ff3932._.js",
+      "static/chunks/turbopack-animania-web-2_9a8fb057._.js"
     ]
   }
 }

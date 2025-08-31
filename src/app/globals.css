@@ -349,7 +349,7 @@ a:focus-visible, button:focus-visible { box-shadow: 0 0 0 3px rgba(17,17,17,.25)
   .btn-theme{padding:9px 10px}
 }
 
-.hero-cta{display:flex;gap:12px;margin-top:24px;flex-wrap:nowrap}
+.hero-cta{display:flex;gap:12px;margin-top:24px;flex-wrap:wrap}
 @media(max-width:420px){.hero-cta .btn{padding:.7rem .8rem;font-size:.92rem}}
 
 
@@ -378,7 +378,7 @@ h1,h2,h3,h4{ font-family: var(--font-display), system-ui, -apple-system, Segoe U
 .hero .section.hero-inner{ max-width:1200px; margin:0 auto; display:grid; gap:48px; align-items:center; min-height:clamp(560px,80vh,760px); grid-template-columns: 1.1fr .9fr }
 @media (max-width: 1024px){
   .hero .section.hero-inner{ grid-template-columns:1fr; text-align:center; }
-  .hero-cta{ justify-content:center; flex-wrap:nowrap; }
+  .hero-cta{ justify-content:center; flex-wrap:wrap; }
 }
 .hero-cta .btn{ min-width: 210px; }
 

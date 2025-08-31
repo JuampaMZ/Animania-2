@@ -98,7 +98,7 @@
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "C:\\Users\\J1\\Desktop\\Animania\\animania-web",
+    "outputFileTracingRoot": "C:\\Users\\J1\\Desktop\\Animania",
     "experimental": {
       "useSkewCookie": false,
       "cacheLife": {
@@ -287,11 +287,11 @@
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "C:\\Users\\J1\\Desktop\\Animania\\animania-web"
+      "root": "C:\\Users\\J1\\Desktop\\Animania"
     }
   },
-  "appDir": "C:\\Users\\J1\\Desktop\\Animania\\animania-web",
-  "relativeAppDir": "",
+  "appDir": "C:\\Users\\J1\\Desktop\\Animania\\animania-web-2",
+  "relativeAppDir": "animania-web-2",
   "files": [
     ".next\\routes-manifest.json",
     ".next\\server\\pages-manifest.json",
